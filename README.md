@@ -14,6 +14,10 @@
 
 El instalador no lleva firma digital de pago. Si Windows avisa: **Más información › Ejecutar de todas formas**. Los artefactos caducan a los 90 días; para recompilar usa **Actions › Build VST3 › Run workflow**. Si macOS se queda en cola, elige otro equipo en esa misma ventana.
 
+## Probarlo en el navegador
+
+Descarga `preview/index.html` y ábrelo: es un solo archivo, sin instalar nada. Deja oír un loop o tu propio audio. Es una versión simplificada: usa las mismas curvas, pero oversampling de 4x como máximo y un Auto Ceiling sin medición entre muestras.
+
 ## Controles
 
 | Control | Rango | Qué hace |
@@ -61,6 +65,7 @@ Source/PluginProcessor.*     parámetros, estado, undo/redo y presets
 Source/PluginEditor.*        distribución del panel
 Source/gui/                  dibujo: pieles, controles, medidor, curva y onda
 Tests/Tests.cpp              pruebas de audio y de estado
+preview/                     vista previa web (src/ + index.html generado con tools/)
 installer/                   instalador de Windows (Inno Setup)
 ```
 

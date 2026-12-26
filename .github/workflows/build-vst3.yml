@@ -3,7 +3,7 @@ name: Build VST3
 on:
   push:
     branches: [main]
-    paths-ignore: ['**.md', 'docs/img/**']
+    paths-ignore: ['**.md', 'docs/img/**', 'preview/**', 'tools/**']
     tags: ['v*']
   pull_request:
   workflow_dispatch:        # botón "Run workflow" en la pestaña Actions
